@@ -68,6 +68,9 @@ maar laat hen uitleggen hoe de oplossing in elkaar steekt.
 
 ## Git
 
+Hieronder vind je enkele nuttige Git-commando's.
+In het begin zal je vermoedelijk heel wat steunen op de hulp van coaches.
+
 ### Afhalen van de repository
 
 Het downloaden van de reposistory moet eenmalig gebeuren.
@@ -111,3 +114,17 @@ $ git pull
 ```
 
 Kijk goed naar de output! Als er merge conflicts zijn, vraag om hulp.
+
+# Ideeën voor uitbreidingen
+
+* Naast gewone "jewels" ook jokers invoeren die kunnen instaan voor elke kleur.
+* Bonusjewels die voor meer meetellen.
+* Twee spelers waarbij bepaalde kleuren (bv. rood) health afpakken van de andere speler.
+* Elke kleur laten overeenkomen met een resource, bv. mana. Een rode ketting maken levert rode mana op. Met voldoende mana kan men spreuken toepassen die het speelbord beïnvloeden (bv. alle rode jewels weg, een volledige rij weg, etc.)
+* Een simpele AI implementeren:
+  * Simpele AI: zoekt naar geldige move
+  * Betere AI: verkiest interessante kettingen (hangt af van exacte spelregels)
+* Animaties invoeren
+* Geluid afspelen
+* High scores
+* Tijdslimiet
