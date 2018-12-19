@@ -21,7 +21,7 @@ Hierna moeten alle teamleden de volgende instructies uitvoeren:
 * Open Git Bash
 * Voer in: `git clone URL`. Dit downloadt alle bestanden (mvc en bejeweled oefeningen). Op zich zijn deze niet nuttig en je kan deze negeren. Het belangrijkste is dat je nu een repo hebt waar je je bestanden met elkaar kunt delen. Het eenvoudigste is om een nieuwe directory aan te maken en daarin je Bejeweled-kloon te plaatsen.
 
-De mvc/bejeweled oefeningen hoef je niet de uploaden. Deze dienen louter als first steps.
+De mvc/bejeweled oefeningen hoef je niet te uploaden. Deze dienen louter als first steps.
 
 
 # Doelstellingen
