@@ -1,3 +1,29 @@
+# Voor de mensen met GitHub-problemen
+
+Deze instructies zijn bedoeld voor de volgende studenten:
+
+* Zij die geen team hebben kunnen opstellen
+* Zij die wel een team hebben kunnen opstellen maar niet alle leden hebben kunnen joinen
+
+Eén teamlid moet de volgende stappen uitvoeren (haal er idealiter een coach bij voor de zekerheid):
+
+* Ga naar [deze pagina](https://github.com/UCLeuvenLimburg/projectweek-dec18-student)
+* Klik rechtsboven op de fork knop. Hierbij maak je je eigen kopie van de repo en bij jij de owner.
+* Eénmaal de repo klaar is, ga naar settings
+* Ga naar Collaborators & teams (links)
+* Invite je andere teamleden.
+
+
+Hierna moeten alle teamleden de volgende instructies uitvoeren:
+
+* Op de hoofdpagina van de repo, klik op "Clone or download" (groene knop rechts)
+* Kopieer de URL
+* Open Git Bash
+* Voer in: `git clone URL`. Dit downloadt alle bestanden (mvc en bejeweled oefeningen). Op zich zijn deze niet nuttig en je kan deze negeren. Het belangrijkste is dat je nu een repo hebt waar je je bestanden met elkaar kunt delen. Het eenvoudigste is om een nieuwe directory aan te maken en daarin je Bejeweled-kloon te plaatsen.
+
+De mvc/bejeweled oefeningen hoef je niet de uploaden. Deze dienen louter als first steps.
+
+
 # Doelstellingen
 
 In vakken zoals Algoritmisch Denken en BOP is het de bedoeling dat je bepaalde competenties verwerft,
