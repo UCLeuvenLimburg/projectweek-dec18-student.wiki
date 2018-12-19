@@ -133,7 +133,7 @@ $ git push
 ```
 # Eerst eigen bestanden bewaren
 $ git add FILENAME
-# git commit -m "MSG"
+$ git commit -m "MSG"
 
 # Binnenhalen
 $ git pull
